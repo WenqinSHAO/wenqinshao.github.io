@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-label="退潮 题图">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#182630"/>
+      <stop offset="0.6" stop-color="#22424c"/>
+      <stop offset="1" stop-color="#2b4e55"/>
+    </linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1e3a43"/>
+      <stop offset="1" stop-color="#13232a"/>
+    </linearGradient>
+    <linearGradient id="sand" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#cdb68f"/>
+      <stop offset="1" stop-color="#a78c66"/>
+    </linearGradient>
+    <linearGradient id="plane" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f4bd93"/>
+      <stop offset="1" stop-color="#dd6c4b"/>
+    </linearGradient>
+    <linearGradient id="silver" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#d4dde3"/>
+      <stop offset="0.5" stop-color="#8fa1b0"/>
+      <stop offset="1" stop-color="#c6d0d6"/>
+    </linearGradient>
+    <radialGradient id="fog" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#e9eef1" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#e9eef1" stop-opacity="0"/>
+    </radialGradient>
+
+    <filter id="grain" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.9  0 0 0 0 0.9  0 0 0 0 0.9  0 0 0 0.13 0"/>
+    </filter>
+    <filter id="sandTex" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.3 0.7" numOctaves="3" stitchTiles="stitch" result="n"/>
+      <feColorMatrix in="n" type="matrix" values="0.1 0 0 0 0.42  0.08 0 0 0 0.31  0.06 0 0 0 0.20  0 0 0 0.3 0" result="col"/>
+      <feComposite in="col" in2="SourceGraphic" operator="in"/>
+    </filter>
+    <filter id="b6"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="b18"><feGaussianBlur stdDeviation="18"/></filter>
+
+    <g id="sardine">
+      <path d="M0 0 C 10 -7 30 -7 42 0 C 30 7 10 7 0 0 Z" fill="url(#silver)" stroke="#5f7483" stroke-width="1"/>
+      <path d="M6 -2 C 14 -5 26 -5 34 -1" stroke="#5f7483" stroke-width="1.5" fill="none" opacity="0.7"/>
+      <circle cx="7" cy="-1.2" r="1.4" fill="#22323c"/>
+    </g>
+  </defs>
+
+  <rect width="1600" height="565" fill="url(#sky)"/>
+  <rect y="565" width="1600" height="335" fill="url(#sea)"/>
+
+  <ellipse cx="800" cy="566" rx="960" ry="150" fill="url(#fog)" filter="url(#b18)"/>
+
+  <g stroke="#3d6268" stroke-opacity="0.5" stroke-width="2" fill="none">
+    <path d="M0 622 Q 200 614 400 622 T 800 622 T 1200 622 T 1600 622"/>
+    <path d="M0 662 Q 260 654 520 662 T 1040 662 T 1600 662"/>
+    <path d="M0 702 Q 300 696 600 702 T 1200 702 T 1600 702"/>
+  </g>
+
+  <g opacity="0.18">
+    <rect x="700" y="520" width="200" height="48" rx="6" fill="#e9eef1"/>
+    <line x1="722" y1="538" x2="878" y2="538" stroke="#e9eef1" stroke-width="3"/>
+    <line x1="722" y1="552" x2="856" y2="552" stroke="#e9eef1" stroke-width="3"/>
+  </g>
+  <ellipse cx="800" cy="566" rx="420" ry="70" fill="url(#fog)" filter="url(#b18)"/>
+
+  <path d="M0 722 C 180 692 300 762 520 732 C 720 706 820 762 1020 738 C 1200 716 1320 768 1600 732 L1600 900 L0 900 Z" fill="url(#sand)"/>
+  <path d="M0 722 C 180 692 300 762 520 732 C 720 706 820 762 1020 738 C 1200 716 1320 768 1600 732 L1600 900 L0 900 Z" fill="#1d2b33" filter="url(#sandTex)" opacity="0.85"/>
+
+  <path d="M0 764 C 200 750 340 794 560 776 C 780 758 900 802 1120 782 C 1300 766 1420 802 1600 782 L1600 900 L0 900 Z" fill="#2b4a54" opacity="0.5" filter="url(#b6)"/>
+  <path d="M0 808 C 220 798 380 830 620 814 C 860 798 980 840 1200 820 C 1360 806 1480 832 1600 822 L1600 900 L0 900 Z" fill="#2f525b" opacity="0.4" filter="url(#b6)"/>
+
+  <path d="M0 726 C 180 696 300 766 520 736 C 720 710 820 766 1020 742 C 1200 720 1320 772 1600 736" stroke="#eef2f2" stroke-width="5" stroke-linecap="round" fill="none" stroke-opacity="0.8"/>
+  <g fill="#eef2f2">
+    <circle cx="40" cy="724" r="3"/>
+    <circle cx="90" cy="716" r="2"/>
+    <circle cx="140" cy="712" r="4"/>
+    <circle cx="210" cy="708" r="2"/>
+    <circle cx="262" cy="716" r="3"/>
+    <circle cx="330" cy="728" r="2.5"/>
+    <circle cx="392" cy="732" r="3"/>
+    <circle cx="452" cy="724" r="2"/>
+    <circle cx="520" cy="720" r="4"/>
+    <circle cx="592" cy="720" r="2"/>
+    <circle cx="662" cy="724" r="3"/>
+    <circle cx="722" cy="730" r="2"/>
+    <circle cx="782" cy="728" r="3"/>
+    <circle cx="852" cy="722" r="2.5"/>
+    <circle cx="922" cy="720" r="4"/>
+    <circle cx="992" cy="722" r="2"/>
+    <circle cx="1062" cy="726" r="3"/>
+    <circle cx="1132" cy="724" r="2"/>
+    <circle cx="1202" cy="722" r="3.5"/>
+    <circle cx="1272" cy="730" r="2"/>
+    <circle cx="1342" cy="742" r="3"/>
+    <circle cx="1402" cy="748" r="2"/>
+    <circle cx="1462" cy="744" r="3"/>
+    <circle cx="1532" cy="736" r="2"/>
+    <circle cx="1582" cy="734" r="2.5"/>
+  </g>
+
+  <g>
+    <use href="#sardine" transform="translate(230 852) rotate(-26) scale(1.0)"/>
+    <use href="#sardine" transform="translate(298 840) rotate(-27) scale(1.05)"/>
+    <use href="#sardine" transform="translate(368 827) rotate(-26) scale(1.1)"/>
+    <use href="#sardine" transform="translate(440 813) rotate(-27) scale(1.12)"/>
+    <use href="#sardine" transform="translate(512 799) rotate(-26) scale(1.12)"/>
+    <use href="#sardine" transform="translate(584 785) rotate(-27) scale(1.1)"/>
+    <use href="#sardine" transform="translate(656 771) rotate(-26) scale(1.05)"/>
+    <use href="#sardine" transform="translate(728 758) rotate(-27) scale(1.0)"/>
+  </g>
+
+  <ellipse cx="1075" cy="408" rx="122" ry="28" fill="#0e1a20" opacity="0.28" filter="url(#b18)"/>
+  <g transform="translate(1060 272) rotate(-38)">
+    <path d="M0 0 L -78 92 L 0 150 L 78 92 Z" fill="url(#plane)"/>
+    <path d="M0 0 L 0 150" stroke="#b9533c" stroke-width="2" opacity="0.55"/>
+    <path d="M0 0 L -78 92" stroke="#f8d3b4" stroke-width="1.5" opacity="0.55"/>
+    <path d="M0 0 L 78 92" stroke="#f8d3b4" stroke-width="1.5" opacity="0.55"/>
+  </g>
+
+  <g fill="#eef2f2">
+    <circle cx="958" cy="398" r="3"/>
+    <circle cx="988" cy="428" r="2"/>
+    <circle cx="918" cy="420" r="4"/>
+    <circle cx="1028" cy="378" r="2"/>
+    <circle cx="946" cy="460" r="5"/>
+    <circle cx="886" cy="448" r="3"/>
+    <circle cx="1016" cy="410" r="3"/>
+    <circle cx="868" cy="470" r="2"/>
+    <circle cx="902" cy="388" r="2"/>
+  </g>
+
+  <text x="110" y="172" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="132" font-weight="600" fill="#e9eef1" letter-spacing="14">退潮</text>
+  <text x="116" y="238" font-family="'Helvetica Neue',Arial,sans-serif" font-size="22" letter-spacing="12" fill="#9fb4ba">EBB TIDE</text>
+  <line x1="110" y1="270" x2="338" y2="270" stroke="#dd6c4b" stroke-width="3"/>
+
+  <rect width="1600" height="900" fill="#000" filter="url(#grain)"/>
+</svg>
