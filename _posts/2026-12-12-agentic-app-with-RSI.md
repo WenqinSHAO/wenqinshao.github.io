@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 把越来越小的事情交给越来越强的 Agent
-date: 2026-06-06
+date: 2026-12-12
 ---
 
 年初写了我的第一个 Skill，[化句成章](https://github.com/WenqinSHAO/skill-sentences-to-article)。平时记下来的想法，有时连一句完整的话都凑不齐。能不能让 Agent 帮我查查资料，把这些只言片语组织成一篇文章？没用几次，这个 Skill 就被我在 ChatGPT 项目里写的几句 prompt 替代了。
