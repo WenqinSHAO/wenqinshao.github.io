@@ -6,7 +6,7 @@ date: 2026-06-06
 
 年初写了我的第一个 Skill，[化句成章](https://github.com/WenqinSHAO/skill-sentences-to-article)。平时记下来的想法，有时连一句完整的话都凑不齐。能不能让 Agent 帮我查查资料，把这些只言片语组织成一篇文章？没用几次，这个 Skill 就被我在 ChatGPT 项目里写的几句 prompt 替代了。
 
-到了年底，又开始写一个码字的小工具，暂且叫 Folio。这回想的是，怎么才能让我自己多写点东西，少让 Agent 写一点。
+到了年底，又开始写一个码字的小工具，暂且叫 [Folio](https://github.com/WenqinSHAO/xiaochao)。这回想的是，怎么才能让我自己多写点东西，少让 Agent 写一点。
 
 这一年断断续续写了几个 Agent 应用，反复琢磨的其实是同一个问题。照模型和通用 Agent 这么个进步速度，还有哪些事情值得自己写一个应用来做？
 
@@ -78,7 +78,11 @@ Ink & Switch 研究的 [Malleable Software](https://www.inkandswitch.com/essay/m
 
 回到码字这件事。在 ChatGPT 里写文档，在 IDE 里写 Markdown，或者直接让 Codex 在一个文件夹里写文章，我用下来往往都变成了 Agent 写，我审稿。想想也很合理。请它帮一点小忙，得交代背景，指明改哪儿，再把结果搬回来。都费了这么大劲儿，索性这一节你替我写了吧。**请 Agent 帮个小忙，怎么反倒比请它帮个大忙还麻烦？**
 
-这是我想写 Folio 最主要的原因。写作软件本来就知道光标停在哪半句话上，这一段引用了哪篇论文，前面几段在讲什么。这些信息可以顺手交给 Agent，还缺什么材料，它自己去找。至于请它动笔改哪几个字，我想单独指定。
+这是我想写 [Folio](https://github.com/WenqinSHAO/xiaochao) 最主要的原因。写作软件本来就知道光标停在哪半句话上，这一段引用了哪篇论文，前面几段在讲什么。这些信息可以顺手交给 Agent，还缺什么材料，它自己去找。至于请它动笔改哪几个字，我想单独指定。
+
+![folio]({{ site.baseurl }}/assets/images/writing-with-folio.svg )
+<p align="center"><em>Own your writing</em></p>
+
 
 **请它帮我斟酌一个词，也可能需要它读完整篇论文。** 比如上面写到 Harness Annealing，实验能支持「学会了独立判断」这个说法吗？还是只能说「撤掉干预后，任务得分仍然接近」？有时候它只要把相关的实验结果指给我看，一个字都不用替我改。
 
